@@ -1,4 +1,4 @@
-Welcome to the Ultimate wiki!
+THE ULTIMATE WIKI
 
 #Table of Contents
 * Memory

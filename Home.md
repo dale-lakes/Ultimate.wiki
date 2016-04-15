@@ -1,5 +1,3 @@
-THE ULTIMATE WIKI
-
 #Table of Contents
 * Memory
    * Tools Used
